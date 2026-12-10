@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "collectible-code"
-abstract: "Package executable creative-code sketches with an immutable source hash."
+abstract: "Static browser tool that wraps a pasted code sketch in a SHA-256 hashed JSON envelope, so any change to the source changes its hash, and shows whether it fits Solana's 4,096-byte v1 limit. It never runs or previews the code. Runs locally."
 repository-code: "https://github.com/nirholas/collectible-code"
-url: "https://three.ws"
+url: "https://nirholas.github.io/collectible-code/"
 authors:
   - name: three.ws
     website: "https://three.ws"

@@ -2,13 +2,13 @@
 
 ## Job to be done
 
-Package executable creative-code sketches with an immutable source hash.
+Wrap a pasted code sketch in a hashed JSON envelope, so any edit to the source changes its SHA-256, and show whether it fits the 4,096-byte Solana transaction v1 limit. The code is never run or previewed, and nothing is stored.
 
 ## User flow
 
 1. Connect a Wallet Standard wallet to identify the creator and inspect v1 support.
 2. Edit the supplied art example.
-3. Generate a deterministic `txv1-labs/1` artifact with a SHA-256 content digest.
+3. Generate a `txv1-labs/1` artifact with a SHA-256 content digest.
 4. Inspect encoded bytes, predicted v1 parts, and transaction savings over legacy.
 5. Copy or download the artifact for review and later publication.
 
@@ -22,4 +22,4 @@ This release is safe to deploy as a non-custodial generator. It does not claim t
 
 ## Growth loop
 
-Every downloaded artifact includes the product slug and a deterministic content hash. A future verified gallery can index successful transactions, reassemble multipart records, and issue a share card without central custody.
+Every downloaded artifact includes the product slug and a SHA-256 content hash. A future verified gallery can index successful transactions, reassemble multipart records, and issue a share card without central custody.
